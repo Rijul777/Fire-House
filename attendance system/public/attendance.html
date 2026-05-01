@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attendance Records</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Attendance Management</h1>
+  
+  <div class="attendance-form">
+    <h2>Mark Your Attendance</h2>
+    <form id="attendanceForm">
+      <input type="text" id="nameInput" placeholder="Enter Your Name" required>
+      <input type="text" id="membershipNumberInput" placeholder="Enter Membership Number" required>
+      <button type="button" id="markBtn">Mark Attendance</button>
+    </form>
+  </div>
+
+  <h2>All Attendance Entries</h2>
+  <table id="attendanceTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Membership Number</th>
+        <th>Email</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody id="attendanceTableBody">
+      <!-- Data will load here -->
+    </tbody>
+  </table>
+
+  <div class="back-btn">
+    <a href="index.html"><button>Back to Home</button></a>
+  </div>
+
+  <script src="attendance.js"></script>
+</body>
+</html>

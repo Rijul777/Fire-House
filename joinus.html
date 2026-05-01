@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Join Us</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #121212; /* Dark background */
+        color: #e0e0e0; /* Light text */
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #1e1e1e; /* Slightly lighter than body for contrast */
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 32px;
+        color: #f98b1d;
+      }
+
+      p {
+        margin-bottom: 20px;
+        line-height: 1.6;
+        color: #bbbbbb;
+        text-align: center;
+      }
+
+      form {
+        margin-bottom: 10px;
+      }
+
+      input[type="text"],
+      input[type="number"],
+      textarea {
+        width: 100%;
+        padding: 12px;
+        background-color: #2a2a2a;
+        border: 1px solid #444;
+        border-radius: 5px;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+        font-size: 14px;
+        color: #f0f0f0;
+        transition: border-color 0.3s ease, background-color 0.3s ease;
+      }
+
+      input[type="text"]:focus,
+      input[type="number"]:focus,
+      textarea:focus {
+        border-color: #ca4f2e;
+        background-color: #333;
+        outline: none;
+      }
+
+      textarea {
+        min-height: 100px;
+        resize: vertical;
+      }
+
+      input[type="submit"] {
+        background-color: #dd7520;
+        color: #000;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+        width: 100%;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #f98b1d;
+        transform: scale(1.02);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Join Fire House.</h1>
+      <p>
+        We are always looking for talented and passionate individuals to join
+        our team. If you think you have what it takes, please fill out the form
+        below and we will get back to you as soon as possible.
+      </p>
+      <form onsubmit="sendWhatsAppMessage(event)">
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="number" id="phone" placeholder="Phone Number" required />
+        <textarea
+          id="message"
+          placeholder="Reason to join and preferred joining date."
+          required
+        ></textarea>
+        <input type="submit" value="Submit via WhatsApp" />
+      </form>
+    </div>
+
+    <script>
+      function sendWhatsAppMessage(e) {
+        e.preventDefault();
+
+        let name = encodeURIComponent(document.getElementById("name").value);
+        let phone = encodeURIComponent(document.getElementById("phone").value);
+        let message = encodeURIComponent(
+          document.getElementById("message").value
+        );
+
+        let whatsappNumber = "917876321771"; // Your WhatsApp number in international format (91 for India)
+
+        let text = `Hello, my name is *${name}*.
+Phone: *${phone}*
+Reason to join: *${message}*`;
+
+        let url = `https://wa.me/${whatsappNumber}?text=${text}`;
+
+        window.open(url, "_blank");
+      }
+    </script>
+  </body>
+</html>

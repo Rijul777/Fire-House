@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+body{
+    background-color: #121212;
+    font-family: 'Inter', sans-serif;
+    color: #f5f5f5;
+    text-align: center;
+}
+
+/* Page container */
+.attendance-page {
+    font-family: 'Inter', sans-serif;
+    background-color: #121212;
+    color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+  }
+
+  h1{
+    font-size: 30px;
+    text-align: center;
+    
+
+  }
+  
+  /* Headings */
+  .attendance-page h1, 
+  .attendance-page h2 {
+    text-align: center;
+    color: #ff9800;
+    margin-bottom: 20px;
+  }
+  
+  /* Form container */
+  .attendance-form {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 0 auto 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  }
+  
+  .attendance-form h2 {
+    margin-bottom: 15px;
+  }
+  
+  /* Inputs */
+  .attendance-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2b2b2b;
+    color: #fff;
+  }
+  
+  .attendance-input::placeholder {
+    color: #aaa;
+  }
+  
+  /* Button */
+  .attendance-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff9800;
+    color: #121212;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .attendance-btn:hover {
+    background-color: #e68900;
+  }
+  
+table{
+    width: 60%;
+    margin: 0 auto;
+}
+
+  /* Table */
+  .attendance-table {
+    width: 60%;
+    border-collapse: collapse;
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .attendance-table th, 
+  .attendance-table td {
+    padding: 12px;
+    text-align: center;
+  }
+  
+  .attendance-table th {
+    background-color: #ff9800;
+    color: #121212;
+  }
+  
+  .attendance-table td {
+    border-top: 1px solid #333;
+  }
+  
+  /* Back button */
+  .attendance-back-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #ff9800;
+    color: #121212;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .attendance-back-btn:hover {
+    background-color: #e68900;
+  }
+  

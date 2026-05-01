@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attendance Records</title>
+  <link rel="stylesheet" href="attandence.css">
+</head>
+<body class="attendance-body" 
+
+
+>
+
+  <h1 class="attendance-title">Attendance Management</h1>
+  
+  <!-- Mark Attendance Form -->
+  <div class="attendance-form-container">
+    <h2 class="attendance-form-heading">Mark Your Attendance</h2>
+    <form id="attendanceForm" class="attendance-form">
+      <input type="text" id="nameInput" class="attendance-input" placeholder="Enter Your Name" required>
+      <input type="text" id="membershipNumberInput" class="attendance-input" placeholder="Enter Membership Number" required>
+      <button type="button" id="markBtn" class="attendance-btn">Mark Attendance</button>
+    </form>
+  </div>
+
+  <h2 class="attendance-table-heading">All Attendance Entries</h2>
+  <table id="attendanceTable" class="attendance-table">
+    <thead>
+      <tr>
+        <th class="attendance-th">ID</th>
+        <th class="attendance-th">Name</th>
+        <th class="attendance-th">Membership Number</th>
+        <th class="attendance-th">Date</th>
+      </tr>
+    </thead>
+    <tbody id="attendanceTableBody" class="attendance-tbody">
+      <!-- Fetched data will be inserted here -->
+    </tbody>
+  </table>
+  
+  <br>
+  <a href="index.html" class="attendance-back-link">
+    <button class="attendance-back-btn">Back to Home</button>
+  </a>
+
+  <script src="attendance.js"></script>
+</body>
+</html>

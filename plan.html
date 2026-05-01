@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation price card effect</title>
+</head>
+<body>
+    <!-- Construction Overlay -->
+    <div class="overlay">
+        <div class="overlay-content">
+            <img src="construction-logo.png" alt="Under Construction">
+            <h2>Plans Under Construction</h2>
+            <p>We are currently updating our membership plans. Check back soon!</p>
+            <a href="index.html" class="back-btn">Back to Home</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>Choose Your Plan</h1>
+        <div class="Price-row">
+            <div class="price-col" data-tilt>
+               <h4>Basic Month</h4>
+                <h3>₹1200 <span>/ Month</span></h3>
+                <ul>
+                    <li>1 Month</li>
+                    <li>Only Gym</li>
+                    <li>No cardio</li>
+                    <li>Diet Plans is also provided.</li>
+                    <li>Full Trainner Support</li>
+                </ul>
+                <button>Add To Cart</button>
+            </div>
+            <div class="price-col" data-tilt>
+                <h4>Super Month</h4>
+                <h3>₹1500 <span>/ Month</span></h3>
+                <ul>
+                    <li>1 Month</li>
+                    <li>Gym</li>
+                    <li>With cardio</li>
+                    <li>Diet Plans is also provided.</li>
+                    <li>Full Trainner support</li>
+                </ul>
+                <button>Add To Cart</button>
+            </div>
+        </div>
+    </div>  
+</body>
+</html>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Overlay Styles */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(18, 18, 18, 0.95);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    backdrop-filter: blur(5px);
+}
+
+.overlay-content img {
+    max-width: 150px;
+    margin-bottom: 25px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.overlay-content h2 {
+    font-size: 36px;
+    color: #ff7200;
+    margin-bottom: 10px;
+}
+
+.overlay-content p {
+    font-size: 18px;
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff7200;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(255, 114, 0, 0.4);
+}
+
+.back-btn:hover {
+    background: #e66a00;
+    transform: translateY(-3px);
+}
+
+/* Page Styles Fixed */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #121212;
+    padding-bottom: 50px;
+}
+
+.container h1 {
+    color: #fff;
+    font-size: 40px;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.Price-row {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-gap: 35px;
+}
+
+.price-col {
+    background-color: #1a1a1a;
+    border: 2px solid #ff7200;
+    padding: 40px;
+    border-radius: 12px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 114, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-col:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 114, 0, 0.3);
+}
+
+.price-col h4 {
+    font-size: 28px;
+    color: #ff7200;
+    margin-bottom: 15px;
+}
+
+.price-col h3 {
+    font-size: 44px;
+    margin: 10px 0 30px;
+    font-weight: 600;
+}
+
+.price-col h3 span {
+    font-size: 20px;
+    color: #888;
+}
+
+.price-col ul {
+    text-align: left;
+    margin: 20px 0;
+    color: #ddd;
+    list-style: none;
+    padding: 0 10px;
+}
+
+.price-col ul li {
+    margin: 15px 0;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.price-col ul li::before {
+    content: '✔';
+    color: #ff7200;
+    font-weight: bold;
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.price-col button {
+    width: 100%;
+    padding: 14px 0;
+    background: #ff7200;
+    border: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.price-col button:hover {
+    background: #e66a00;
+}
+</style>
